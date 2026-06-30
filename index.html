@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dad's Emergency Vada Pav Locator</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥔</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="crumbs" id="crumbs" aria-hidden="true"></div>
+
+<!-- ============ SCREEN 1: HOME ============ -->
+<main class="screen screen--home is-active" id="screen-home">
+
+  <div class="badge-council" id="badge-council">
+    <span class="badge-council__seal">🥔</span>
+    <span class="badge-council__text">Potato Council<br>Approved</span>
+  </div>
+
+  <div class="hero">
+    <div class="mascot-wrap" id="mascotWrap">
+      <div class="steam steam--1"></div>
+      <div class="steam steam--2"></div>
+      <div class="steam steam--3"></div>
+      <div class="mascot" id="mascot">🥔</div>
+      <div class="mascot-shadow"></div>
+    </div>
+
+    <p class="eyebrow">An Emergency Service, Established by Daughterly Decree</p>
+
+    <h1 class="title">
+      <span class="title__line title__line--1">Dad's</span>
+      <span class="title__line title__line--2">Emergency</span>
+      <span class="title__line title__line--3">Vada Pav</span>
+      <span class="title__line title__line--4">Locator</span>
+    </h1>
+
+    <p class="subtitle">Because every problem looks smaller after a vada pav.</p>
+
+    <button class="btn btn--primary" id="findBtn">
+      <span class="btn__icon">🥔</span>
+      <span class="btn__label">Find My Vada Pav</span>
+      <span class="btn__shine"></span>
+    </button>
+
+    <button class="link-btn" id="meterBtn">Check the Emergency Carb Meter →</button>
+  </div>
+
+  <footer class="footer">Made with ❤️ by Siya for Dad</footer>
+</main>
+
+<!-- ============ SCREEN 2: LOADING ============ -->
+<section class="screen screen--loading" id="screen-loading" aria-live="polite">
+  <div class="loading-card">
+    <div class="orbit">
+      <div class="orbit__ring"></div>
+      <div class="orbit__potato">🥔</div>
+      <div class="orbit__crumb orbit__crumb--1">·</div>
+      <div class="orbit__crumb orbit__crumb--2">·</div>
+      <div class="orbit__crumb orbit__crumb--3">·</div>
+    </div>
+
+    <p class="loading-mission">Mission: <strong>Find Dad a Vada Pav</strong></p>
+
+    <p class="loading-joke" id="loadingJoke">Consulting the Potato Council&hellip;</p>
+
+    <div class="progress">
+      <div class="progress__bar" id="progressBar"></div>
+    </div>
+
+    <p class="loading-percent" id="loadingPercent">0%</p>
+  </div>
+</section>
+
+<!-- ============ SCREEN 3: SUCCESS ============ -->
+<section class="screen screen--success" id="screen-success">
+  <div class="confetti-field" id="confettiField" aria-hidden="true"></div>
+
+  <div class="success-card">
+    <div class="success-icon">🚨</div>
+    <h2 class="success-title">Mission Successful!</h2>
+    <p class="success-message">We've located your next bite of happiness.</p>
+
+    <div class="success-meta">
+      <span class="success-meta__item">📍 Nearest stalls: located</span>
+      <span class="success-meta__item">🌶️ Spice level: dad-appropriate</span>
+      <span class="success-meta__item">✅ Council seal: verified</span>
+    </div>
+
+    <button class="btn btn--primary btn--success" id="goBtn">
+      <span class="btn__icon">🚗</span>
+      <span class="btn__label">Take Me To My Vada Pav</span>
+      <span class="btn__shine"></span>
+    </button>
+
+    <button class="link-btn" id="anotherJokeBtn">Tell me another joke →</button>
+  </div>
+
+  <footer class="footer">Made with ❤️ by Siya for Dad</footer>
+</section>
+
+<!-- ============ DENIED LOCATION MODAL ============ -->
+<div class="modal" id="deniedModal">
+  <div class="modal__card">
+    <div class="modal__icon">🥔</div>
+    <h3>The Potato Council needs your location</h3>
+    <p>No worries — we can still search nearby vada pav stalls for you using Google Maps directly.</p>
+    <button class="btn btn--primary btn--small" id="modalProceedBtn">Search Anyway</button>
+  </div>
+</div>
+
+<!-- hidden carb meter easter egg -->
+<div class="modal" id="meterModal">
+  <div class="modal__card">
+    <div class="modal__icon">🌡️</div>
+    <h3>Emergency Carb Meter</h3>
+    <div class="meter">
+      <div class="meter__fill" id="meterFill"></div>
+    </div>
+    <p class="meter__label" id="meterLabel">Reading...</p>
+    <button class="btn btn--primary btn--small" id="meterCloseBtn">Got it</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
